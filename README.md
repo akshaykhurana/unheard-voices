@@ -26,11 +26,23 @@ Unheard Voices uses scroll-driven horizontal map navigation to guide visitors th
 
 Webflow interactions require a local static server — opening HTML files directly (`file://`) will not work.
 
+Internal links use extensionless paths (`/about`, `/map`) like on Cloudflare Pages. **`python3 -m http.server` does not support those** and will 404 on navbar links.
+
+**Option A — project server (recommended):**
+
+```bash
+python3 scripts/serve-local.py
+```
+
+Then open http://127.0.0.1:9877/map
+
+**Option B — npx serve:**
+
 ```bash
 npx serve .
 ```
 
-Then open http://localhost:3000
+Then open http://localhost:3000/map
 
 ## Pages
 
