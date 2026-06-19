@@ -6,8 +6,11 @@ Created by Bhavya Gupta (MFA Design and Technology '21, Parsons School of Design
 
 ## Live site
 
-<!-- Update after Cloudflare Pages deployment -->
 https://unheard-voices.pages.dev
+
+## Repository
+
+https://github.com/akshaykhurana/unheard-voices
 
 ## About the project
 
@@ -46,4 +49,18 @@ This site deploys to Cloudflare Pages with no build step:
 - **Build command:** (none)
 - **Build output directory:** `/` (repository root)
 
-Push to `main` to trigger automatic redeployment.
+### Redeploying
+
+**Option A — Cloudflare Dashboard (recommended for auto-deploy):**
+
+1. Open [Cloudflare Pages](https://dash.cloudflare.com/?to=/:account/pages) → **unheard-voices** → **Settings** → **Builds & deployments**
+2. Connect GitHub repository `akshaykhurana/unheard-voices`
+3. Set production branch to `main`, leave build command empty, output directory `/`
+4. Future pushes to `main` will deploy automatically
+
+**Option B — Wrangler CLI:**
+
+```bash
+export CLOUDFLARE_ACCOUNT_ID=2a136d265eb4cedf2ff60ac20c25085e
+wrangler pages deploy . --project-name=unheard-voices --branch=main
+```
