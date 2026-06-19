@@ -10,7 +10,7 @@ https://unheard-voices.pages.dev
 
 ## Repository
 
-https://github.com/akshaykhurana/unheard-voices
+https://github.com/akshaykhurana/webflow-unheard-voices
 
 ## About the project
 
@@ -54,7 +54,7 @@ This site deploys to Cloudflare Pages with no build step:
 **Option A — Cloudflare Dashboard (recommended for auto-deploy):**
 
 1. Open [Cloudflare Pages](https://dash.cloudflare.com/?to=/:account/pages) → **unheard-voices** → **Settings** → **Builds & deployments**
-2. Connect GitHub repository `akshaykhurana/unheard-voices`
+2. Connect GitHub repository `akshaykhurana/webflow-unheard-voices`
 3. Set production branch to `main`, leave build command empty, output directory `/`
 4. Future pushes to `main` will deploy automatically
 
