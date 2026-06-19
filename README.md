@@ -49,11 +49,13 @@ This site deploys to Cloudflare Pages with no build step:
 - **Build command:** (none)
 - **Build output directory:** `/` (repository root)
 
+Cloudflare Pages automatically serves extensionless URLs (e.g. `/map` serves `map.html`). Do not add `_redirects` rules that rewrite back to `.html` files — that conflicts with Cloudflare's built-in HTML handling and causes redirect loops.
+
 ### Redeploying
 
 **Option A — Cloudflare Dashboard (recommended for auto-deploy):**
 
-1. Open [Cloudflare Pages](https://dash.cloudflare.com/?to=/:account/pages) → **unheard-voices** → **Settings** → **Builds & deployments**
+1. Open [Cloudflare Pages](https://dash.cloudflare.com/?to=/:account/pages) → **webflow-unheard-voices** → **Settings** → **Builds & deployments**
 2. Connect GitHub repository `akshaykhurana/webflow-unheard-voices`
 3. Set production branch to `main`, leave build command empty, output directory `/`
 4. Future pushes to `main` will deploy automatically
@@ -62,5 +64,5 @@ This site deploys to Cloudflare Pages with no build step:
 
 ```bash
 export CLOUDFLARE_ACCOUNT_ID=2a136d265eb4cedf2ff60ac20c25085e
-wrangler pages deploy . --project-name=unheard-voices --branch=main
+wrangler pages deploy . --project-name=webflow-unheard-voices --branch=main
 ```
