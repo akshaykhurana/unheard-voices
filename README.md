@@ -2,11 +2,11 @@
 
 Digital storytelling platform presenting narratives of migrant women workers affected by the COVID-19 pandemic in Reay Road, Mumbai.
 
-Created by Bhavya Gupta (MFA Design and Technology '21, Parsons School of Design) in collaboration with Khaana Chahiye Foundation.
+Created by Bhavya Gupta (MFA Design and Technology '21, Parsons School of Design) in collaboration with Khaana Chahiye Foundation and Akshay Khurana.
 
 ## Live site
 
-https://unheard-voices.pages.dev
+https://webflow-unheard-voices.pages.dev
 
 ## Repository
 
